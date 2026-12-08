@@ -28,3 +28,4 @@ This is the Minerva migration team for EHS.
 | Product | Classification | Status | Sandbox database |
 |---|---|---|---|
 | [Incident Metrics](products/INCIDENT_METRICS/) | Internal | REGISTERED | `CORP_EHS_INCIDENT_METRICS_SND` |
+| [Training Compliance](products/TRAINING_COMPLIANCE/) | Internal | REGISTERED | `CORP_EHS_TRAINING_COMPLIANCE_SND` |
