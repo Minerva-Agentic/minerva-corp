@@ -1,0 +1,50 @@
+{
+  "product_id": "f72ce669-123e-4c5b-8080-b2610802cbde",
+  "product_name": "TRAINING_COMPLIANCE",
+  "full_name": "CORP_EHS__TRAINING_COMPLIANCE",
+  "team_name": "CORP_EHS",
+  "display_name": "Training Compliance",
+  "description": "Completion status of mandatory EHS training by site and role, refreshed monthly. Aggregated counts only, no individual records.",
+  "business_purpose": "Track training compliance across sites.",
+  "owner": "jamaal_smith@cargill.com",
+  "classification": "Internal",
+  "domain": "EHS",
+  "source_systems": [
+    "sharepoint / EHS Training"
+  ],
+  "output_ports": [],
+  "refresh_sla": "",
+  "consumers": [],
+  "status": "REGISTERED",
+  "approval": {
+    "status": "AUTO_APPROVED"
+  },
+  "snowflake": {
+    "owning_entity": "corp_ehs",
+    "data_layers": [
+      "curated"
+    ],
+    "serving_purpose": "",
+    "sources": [
+      {
+        "system": "sharepoint",
+        "instance": "ehs_training",
+        "cdp": false
+      }
+    ],
+    "databases": {
+      "snd": "CORP_EHS_TRAINING_COMPLIANCE_SND",
+      "dev": "CORP_EHS_TRAINING_COMPLIANCE_DEV",
+      "qa": "CORP_EHS_TRAINING_COMPLIANCE_QA",
+      "prd": "CORP_EHS_TRAINING_COMPLIANCE_PRD"
+    },
+    "schemas": [
+      "LH_SHAREPOINT_EHS_TRAINING",
+      "LH_SHAREPOINT_EHS_TRAINING_RAW_SERVING",
+      "CMP_CURATED"
+    ],
+    "naming": "DEC-24/DEC-25 (generated; do not edit databases or schemas)"
+  },
+  "request_id": "38d4d612-b185-46ad-a9ab-a3f637a57aea",
+  "source": "FORM"
+}
