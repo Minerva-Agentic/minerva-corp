@@ -1,0 +1,59 @@
+{
+  "product_id": "67843e7e-15b2-4137-a6b4-29133194d184",
+  "product_name": "INCIDENT_METRICS",
+  "full_name": "CORP_EHS__INCIDENT_METRICS",
+  "team_name": "CORP_EHS",
+  "display_name": "Incident Metrics",
+  "description": "Monthly counts and rates of reported EHS incidents by site, for trend reporting.",
+  "business_purpose": "Track safety performance across sites.",
+  "owner": "jamaal_smith@cargill.com",
+  "classification": "Internal",
+  "domain": "EHS",
+  "source_systems": [
+    "Salesforce (Incident Management",
+    "not via CDP); CSV file (site headcount",
+    "not via CDP)"
+  ],
+  "output_ports": [],
+  "refresh_sla": "",
+  "consumers": [],
+  "status": "REGISTERED",
+  "approval": {
+    "status": "AUTO_APPROVED"
+  },
+  "snowflake": {
+    "owning_entity": "corp_ehs",
+    "data_layers": [
+      "curated"
+    ],
+    "serving_purpose": "",
+    "sources": [
+      {
+        "system": "sfdc",
+        "instance": "incident_management",
+        "cdp": false
+      },
+      {
+        "system": "csv",
+        "instance": "site_headcount",
+        "cdp": false
+      }
+    ],
+    "databases": {
+      "snd": "CORP_EHS_INCIDENT_METRICS_SND",
+      "dev": "CORP_EHS_INCIDENT_METRICS_DEV",
+      "qa": "CORP_EHS_INCIDENT_METRICS_QA",
+      "prd": "CORP_EHS_INCIDENT_METRICS_PRD"
+    },
+    "schemas": [
+      "LH_SFDC_INCIDENT_MANAGEMENT",
+      "LH_SFDC_INCIDENT_MANAGEMENT_RAW_SERVING",
+      "LH_CSV_SITE_HEADCOUNT",
+      "LH_CSV_SITE_HEADCOUNT_RAW_SERVING",
+      "CMP_CURATED"
+    ],
+    "naming": "DEC-24/DEC-25 (generated; do not edit databases or schemas)"
+  },
+  "request_id": "7fa82e22-598b-4a6a-a5fe-33a7f4a28814",
+  "source": "FORM"
+}

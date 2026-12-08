@@ -8,7 +8,7 @@ This is the Minerva migration team for EHS.
 |---|---|
 | Area | Corporate Functions (`CORP`) |
 | Subgroup | EHS |
-| Snowflake | `CORP_EHS_DB`, `CORP_EHS_WH`, roles `CORP_EHS_READER` < `CORP_EHS_ENGINEER` < `CORP_EHS_OWNER` |
+| Snowflake | Warehouse `CORP_EHS_<ENV>_WH`; persona roles `CORP_EHS_<ENV>_DATACONSUMER` < `CORP_EHS_<ENV>_DATAENGINEER`; one database per data product (`<OWNING_ENTITY>_<PRODUCT>_<ENV>`, ENV = SND/DEV/QA/PRD) |
 | GitHub team | `@Minerva-Agentic/corp-ehs` |
 | Team ID | `88ae5114-9432-4875-b719-e754bede0a01` |
 
@@ -25,4 +25,6 @@ This is the Minerva migration team for EHS.
 
 ## Data products
 
-None yet.
+| Product | Classification | Status | Sandbox database |
+|---|---|---|---|
+| [Incident Metrics](products/INCIDENT_METRICS/) | Internal | REGISTERED | `CORP_EHS_INCIDENT_METRICS_SND` |
